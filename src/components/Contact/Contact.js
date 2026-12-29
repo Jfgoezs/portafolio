@@ -19,7 +19,7 @@ const Contact = () => {
     },
     {
       name: "Email",
-      url: "jfgoezs@gmail.com",
+      url: "mailto:jfgoezs@gmail.com",
       icon: "✉️"
     }
   ];

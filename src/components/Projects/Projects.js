@@ -3,7 +3,8 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import './Projects.css';
 import app3 from '../../assets/img/app3.png';
-import app2 from '../../assets/img/app2.png'
+import app2 from '../../assets/img/app2.png';
+import parceras from '../../assets/img/parceras.png';
 
 const Projects = () => {
   const { t } = useTranslation();
@@ -12,17 +13,17 @@ const Projects = () => {
     {
       id: 1,
       title: "Parceras",
-      description: "Aplicación para psicologos. (En proceso de despliegue)",
-      stack: ["React", "Node.js", "MongoDB", "Stripe"],
-      projectLink: "",
-      codeLink: "",
-      image: ""
+      description: t('projects.descriptions.parceras'),
+      stack: ["React", "Vite", "Node.js", "Express", "Prisma", "PostgreSQL (Neon)", "Ant Design"],
+      projectLink: "https://parceras.jfgoezs.online/",
+      codeLink: "https://github.com/Jfgoezs/parceras",
+      image: parceras
     },
     {
       id: 2,
       title: "Syncro",
-      description: "Aplicación para gestionar mi día",
-      stack: ["Next.js", "React", "Prisma", "PostgreSQL (Neon)", "Ant Design", "Framer Motion", "Three.js", "Day.js", "Canvas Confetti"],
+      description: t('projects.descriptions.syncro'),
+      stack: ["Next.js", "React", "Prisma", "PostgreSQL (Neon)", "Ant Design", "Framer Motion", "Recharts"],
       projectLink: "https://syncro.jfgoezs.online/",
       codeLink: "https://github.com/Jfgoezs/syncro",
       image: app2
@@ -30,8 +31,8 @@ const Projects = () => {
     {
       id: 3,
       title: "Finanzas Mini",
-      description: "Dashboard de finanzas personales",
-      stack: ["Next.js 14", "PostgreSQL", "Tailwind CSS", "Prisma", "Chart.js", "Framer Motion", "Ant Design"],
+      description: t('projects.descriptions.finanzas'),
+      stack: ["Next.js 14", "PostgreSQL (Neon)", "Tailwind CSS", "Prisma", "Chart.js", "Framer Motion", "Ant Design"],
       projectLink: "https://finanzas-mini.jfgoezs.online/", 
       codeLink: "https://github.com/Jfgoezs/finanzas",
       image: app3

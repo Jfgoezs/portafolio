@@ -10,7 +10,8 @@ const Hero = () => {
   const { t, i18n } = useTranslation();
 
   // Seleccionar el CV según el idioma actual
-  const currentCV = i18n.language === 'es' ? cvEs : cvEn;
+  const isSpanish = i18n.resolvedLanguage === 'es';
+  const currentCV = isSpanish ? cvEs : cvEn;
 
   const userData = {
     name: t('hero.name'),
@@ -18,20 +19,10 @@ const Hero = () => {
     bio: t('hero.bio'),
     funFact: t('hero.funFact'),
     background: t('hero.background'),
-    experiences: [
-      {
-        company: "Instituto Tecnológico Metropolitano (ITM)",
-        role: "Desarrollador Frontend",
-        period: "Mar. 2025 - Actualidad"
-      },
-      {
-        company: "Gobernación de Antioquia",
-        role: "Desarrollador Django",
-        period: "Jul. 2024 - Dic. 2024"
-      }
-    ],
+    experiences: t('hero.experiences', { returnObjects: true }),
     avatar: miFoto,
-    cvLink: currentCV
+    cvLink: currentCV,
+    cvFileName: isSpanish ? 'Felipe-Goez-CV-ES.pdf' : 'Felipe-Goez-CV-EN.pdf'
   };
 
   const containerVariants = {
@@ -109,7 +100,7 @@ const Hero = () => {
               className="cta-button"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              download
+              download={userData.cvFileName}
             >
               {t('hero.downloadCV')}
             </motion.a>

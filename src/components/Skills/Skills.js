@@ -3,44 +3,51 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import {
   SiReact,
+  SiNextdotjs,
   SiJavascript,
   SiHtml5,
   SiCss,
-  SiNodedotjs,
-  SiGit,
-  SiPostgresql,
-  SiMongodb,
-  SiPython,
-  SiFigma,
   SiTailwindcss,
-  SiNextdotjs,
-  SiDocker,
-  SiTypescript,
-  SiJest,
-  SiPrisma
+  SiAntdesign,
+  SiFramer,
+  SiChartdotjs,
+  SiNodedotjs,
+  SiPython,
+  SiDjango,
+  SiPostgresql,
+  SiMysql,
+  SiPrisma,
+  SiGit,
+  SiGithub,
+  SiClaude
 } from 'react-icons/si';
+import { FaChartBar } from 'react-icons/fa';
 import './Skills.css';
 
 const Skills = () => {
   const { t } = useTranslation();
 
+  // Los logos negros usan el color del texto para verse también en modo oscuro
   const skills = [
     { name: "React", icon: SiReact, color: "#61DAFB" },
+    { name: "Next.js", icon: SiNextdotjs, color: "var(--text-primary)" },
     { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
     { name: "HTML5", icon: SiHtml5, color: "#E34F26" },
-    { name: "CSS", icon: SiCss, color: "#1572B6" },
+    { name: "CSS3", icon: SiCss, color: "#1572B6" },
+    { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
+    { name: "Ant Design", icon: SiAntdesign, color: "#1677FF" },
+    { name: "Framer Motion", icon: SiFramer, color: "#0055FF" },
+    { name: "Chart.js", icon: SiChartdotjs, color: "#FF6384" },
     { name: "Node.js", icon: SiNodedotjs, color: "#339933" },
-    { name: "Git", icon: SiGit, color: "#F05032" },
-    { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
-    { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
     { name: "Python", icon: SiPython, color: "#3776AB" },
-    { name: "Figma", icon: SiFigma, color: "#F24E1E" },
-    { name: "Tailwind", icon: SiTailwindcss, color: "#06B6D4" },
-    { name: "Next.js", icon: SiNextdotjs, color: "#000000" },
-    { name: "Docker", icon: SiDocker, color: "#2496ED" },
-    { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
-    { name: "Jest", icon: SiJest, color: "#C21325" },
-    { name: "Prisma", icon: SiPrisma, color: "#2D3748" }
+    { name: "Django", icon: SiDjango, color: "#44B78B" },
+    { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
+    { name: "MySQL", icon: SiMysql, color: "#4479A1" },
+    { name: "Prisma", icon: SiPrisma, color: "var(--text-primary)" },
+    { name: "Git", icon: SiGit, color: "#F05032" },
+    { name: "GitHub", icon: SiGithub, color: "var(--text-primary)" },
+    { name: "Power BI", icon: FaChartBar, color: "#F2C811" },
+    { name: "Claude Code", icon: SiClaude, color: "#D97757" }
   ];
 
   const containerVariants = {

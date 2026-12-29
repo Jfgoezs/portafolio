@@ -1,8 +1,31 @@
-import { render, screen } from '@testing-library/react';
+import { act, render, screen } from '@testing-library/react';
 import App from './App';
+import i18n from './i18n';
 
-test('renders learn react link', () => {
+beforeAll(() => {
+  // jsdom no incluye IntersectionObserver, que usa Framer Motion
+  global.IntersectionObserver = class {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+  };
+});
+
+test.each([
+  ['es-419', 'Desarrollador Full-Stack', 'Descargar CV', 'Felipe-Goez-CV-ES.pdf'],
+  ['en-US', 'Full-Stack Developer', 'Download CV', 'Felipe-Goez-CV-EN.pdf'],
+])('con %s muestra los textos y el CV del idioma', async (lng, role, cvLabel, cvFile) => {
+  await act(() => i18n.changeLanguage(lng));
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  expect(screen.getByText(role)).toBeInTheDocument();
+  expect(screen.getByText(cvLabel)).toHaveAttribute('download', cvFile);
+  expect(document.documentElement.lang).toBe(lng.slice(0, 2));
+});
+
+test('todos los enlaces tienen un destino válido', () => {
+  render(<App />);
+  screen.getAllByRole('link')
+    .filter((link) => !link.hasAttribute('download'))
+    .forEach((link) => expect(link.getAttribute('href')).toMatch(/^(https:\/\/|mailto:)/));
 });

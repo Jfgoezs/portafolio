@@ -1,10 +1,25 @@
 {
+  "meta": {
+    "title": "Felipe Goez | Full-Stack Developer"
+  },
   "hero": {
     "name": "Felipe Goez",
-    "role": "Full stack Developer",
-    "bio": "I'm a junior developer experienced in creating modern and scalable applications using React on the frontend and Node.js on the backend. I'm passionate about transforming ideas into functional products, with intuitive interfaces and solid architectures. I enjoy solving complex problems and learning new technologies that enhance the user experience.",
-    "funFact": "My favorite manwha is Eleceed. I really like how the strongest person in that world lives his life as a cat when he's not fighting",
+    "role": "Full-Stack Developer",
+    "bio": "Full-Stack Developer with 2+ years of experience in React, Next.js, Node.js and Django. I built a single sign-on (SSO) system for 4 applications and led the migration of tens of millions of cadastral and registry records to PostgreSQL. I also build dashboards and admin tools for operational teams. Open to remote roles.",
+    "funFact": "My favorite manhwa is Eleceed. I love that the strongest character in that world lives as a cat when he's not fighting.",
     "background": "Professional Experience",
+    "experiences": [
+      {
+        "company": "Medellín City Hall (Alcaldía de Medellín)",
+        "role": "React and Next.js Developer",
+        "period": "Mar 2025 – Present"
+      },
+      {
+        "company": "Government of Antioquia (Gobernación de Antioquia)",
+        "role": "Full-Stack Developer (Django) – Internship",
+        "period": "Jul 2024 – Dec 2024"
+      }
+    ],
     "aboutMe": "About Me",
     "funFactTitle": "Fun Fact",
     "downloadCV": "Download CV"
@@ -15,7 +30,12 @@
   "projects": {
     "title": "Projects",
     "viewProject": "View Project",
-    "viewCode": "View Code"
+    "viewCode": "View Code",
+    "descriptions": {
+      "parceras": "Case management platform for a women's psychosocial support program. It centralizes profiles, follow-ups and opportunities, and flags who needs attention first. Demo uses fictional data.",
+      "syncro": "Personal organizer that brings daily tasks, a calendar and gym routines together, with completion charts and a history for every exercise.",
+      "finanzas": "Dashboard that shows where the money goes: record income and expenses, filter them by category or month, and chart how they change over time."
+    }
   },
   "contact": {
     "title": "Contact",

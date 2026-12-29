@@ -14,6 +14,12 @@ const resources = {
   }
 };
 
+// Mantiene el idioma y el título del documento sincronizados con la interfaz
+i18n.on('languageChanged', () => {
+  document.documentElement.lang = i18n.resolvedLanguage;
+  document.title = i18n.t('meta.title');
+});
+
 i18n
   .use(LanguageDetector) // Detecta el idioma del navegador
   .use(initReactI18next) // Passes i18n instance to react-i18next

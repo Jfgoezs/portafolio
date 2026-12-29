@@ -47,6 +47,7 @@ Open [http://localhost:3000](http://localhost:3000). Run `npm run build` to crea
 
 ## Featured projects
 
+- **[Parceras](https://github.com/Jfgoezs/parceras)**: case management for a psychosocial support program
 - **[Syncro](https://github.com/Jfgoezs/syncro)**: personal organizer for tasks, events and workouts
 - **[Finanzas Mini](https://github.com/Jfgoezs/finanzas)**: personal finance dashboard
 

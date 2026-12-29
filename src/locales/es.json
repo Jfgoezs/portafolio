@@ -1,12 +1,27 @@
 {
+  "meta": {
+    "title": "Felipe Goez | Desarrollador Full-Stack"
+  },
   "hero": {
     "name": "Felipe Goez",
-    "role": "Desarrollador Full stack",
-    "bio": "Soy un desarrollador junior con experiencia creando aplicaciones modernas y escalables usando React en el frontend y Node.js en el backend. Me apasiona transformar ideas en productos funcionales, con interfaces intuitivas y arquitecturas sólidas. Disfruto resolver problemas complejos y aprender nuevas tecnologías que potencien la experiencia del usuario.",
-    "funFact": "Mi manwha favorito es Eleceed, me gusta mucho como la persona más fuerte de ese mundo vive su vida como un gato cuando no esta luchando",
-    "background": "Experiencia Profesional",
-    "aboutMe": "Sobre Mí",
-    "funFactTitle": "Dato Curioso",
+    "role": "Desarrollador Full-Stack",
+    "bio": "Desarrollador Full-Stack con más de 2 años de experiencia en React, Next.js, Node.js y Django. Desarrollé un SSO para 4 aplicaciones y lideré la migración de decenas de millones de registros catastrales y registrales a PostgreSQL. También creo dashboards y herramientas administrativas para equipos operativos. Disponible para trabajo remoto.",
+    "funFact": "Mi manhwa favorito es Eleceed. Me encanta que el personaje más fuerte de ese mundo viva como un gato cuando no está luchando.",
+    "background": "Experiencia profesional",
+    "experiences": [
+      {
+        "company": "Alcaldía de Medellín",
+        "role": "Desarrollador React y Next.js",
+        "period": "Mar. 2025 – Actualidad"
+      },
+      {
+        "company": "Gobernación de Antioquia",
+        "role": "Desarrollador Full-Stack (Django) – Práctica profesional",
+        "period": "Jul. 2024 – Dic. 2024"
+      }
+    ],
+    "aboutMe": "Sobre mí",
+    "funFactTitle": "Dato curioso",
     "downloadCV": "Descargar CV"
   },
   "skills": {
@@ -14,8 +29,13 @@
   },
   "projects": {
     "title": "Proyectos",
-    "viewProject": "Ver Proyecto",
-    "viewCode": "Ver Código"
+    "viewProject": "Ver proyecto",
+    "viewCode": "Ver código",
+    "descriptions": {
+      "parceras": "Plataforma de acompañamiento psicosocial a mujeres. Centraliza fichas, seguimientos y oportunidades, y alerta qué casos atender primero. Demo con datos ficticios.",
+      "syncro": "Organizador personal que reúne tareas diarias, agenda y rutinas de gimnasio, con gráficas de cumplimiento e historial de cada ejercicio.",
+      "finanzas": "Dashboard que muestra en qué se va el dinero: registra ingresos y gastos, los filtra por categoría o mes y grafica su evolución."
+    }
   },
   "contact": {
     "title": "Contacto",
