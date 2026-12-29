@@ -74,7 +74,7 @@
     "viewCode": "View Code",
     "descriptions": {
       "parceras": "Case management platform for a women's psychosocial support program. It centralizes profiles, follow-ups and opportunities, and flags who needs attention first. Demo uses fictional data.",
-      "syncro": "Personal organizer that brings daily tasks, a calendar and gym routines together, with completion charts and a history for every exercise.",
+      "syncro": "Personal organizer with daily tasks, a calendar and gym routines. Every person has an account with protected data, and the demo opens in one click. Automated tests run on every change.",
       "finanzas": "Dashboard that shows where the money goes: record income and expenses, filter them by category or month, and chart how they change over time."
     }
   },

@@ -74,7 +74,7 @@
     "viewCode": "Ver código",
     "descriptions": {
       "parceras": "Plataforma de acompañamiento psicosocial a mujeres. Centraliza fichas, seguimientos y oportunidades, y alerta qué casos atender primero. Demo con datos ficticios.",
-      "syncro": "Organizador personal que reúne tareas diarias, agenda y rutinas de gimnasio, con gráficas de cumplimiento e historial de cada ejercicio.",
+      "syncro": "Organizador personal con tareas diarias, agenda y rutinas de gimnasio. Cada persona tiene su cuenta y sus datos protegidos, y la demo se abre con un clic. Con pruebas automáticas en cada cambio.",
       "finanzas": "Dashboard que muestra en qué se va el dinero: registra ingresos y gastos, los filtra por categoría o mes y grafica su evolución."
     }
   },
