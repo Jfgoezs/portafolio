@@ -34,7 +34,7 @@ const Projects = () => {
       id: 2,
       title: "Syncro",
       description: t('projects.descriptions.syncro'),
-      stack: ["Next.js", "React", "Prisma", "PostgreSQL (Neon)", "Ant Design", "Framer Motion", "Recharts"],
+      stack: ["Next.js", "React", "Prisma", "PostgreSQL (Neon)", "Ant Design"],
       projectLink: "https://syncro.jfgoezs.online/",
       codeLink: "https://github.com/Jfgoezs/syncro",
       image: app2
