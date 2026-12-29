@@ -27,5 +27,13 @@ test('todos los enlaces tienen un destino válido', () => {
   render(<App />);
   screen.getAllByRole('link')
     .filter((link) => !link.hasAttribute('download'))
-    .forEach((link) => expect(link.getAttribute('href')).toMatch(/^(https:\/\/|mailto:)/));
+    .map((link) => link.getAttribute('href'))
+    .forEach((href) => {
+      if (href.startsWith('#')) {
+        // Los enlaces internos deben apuntar a una sección existente
+        expect(document.getElementById(href.slice(1))).toBeInTheDocument();
+      } else {
+        expect(href).toMatch(/^(https:\/\/|mailto:)/);
+      }
+    });
 });

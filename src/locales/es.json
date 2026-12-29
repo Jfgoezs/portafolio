@@ -5,24 +5,44 @@
   "hero": {
     "name": "Felipe Goez",
     "role": "Desarrollador Full-Stack",
-    "bio": "Desarrollador Full-Stack con más de 2 años de experiencia en React, Next.js, Node.js y Django. Desarrollé un SSO para 4 aplicaciones y lideré la migración de decenas de millones de registros catastrales y registrales a PostgreSQL. También creo dashboards y herramientas administrativas para equipos operativos. Disponible para trabajo remoto.",
-    "funFact": "Mi manhwa favorito es Eleceed. Me encanta que el personaje más fuerte de ese mundo viva como un gato cuando no está luchando.",
-    "background": "Experiencia profesional",
-    "experiences": [
+    "stack": "React · Next.js · Node.js",
+    "location": "Medellín, Colombia. Disponible para trabajo remoto",
+    "contactMe": "Contáctame",
+    "downloadCV": "Descargar CV",
+    "aboutMe": "Sobre mí",
+    "bio": "Creo aplicaciones web, dashboards y herramientas administrativas. Tengo más de 2 años de experiencia y participo en todo el proceso: desde levantar requerimientos y modelar los datos hasta entregar la interfaz.",
+    "funFactTitle": "Dato curioso",
+    "funFact": "Mi manhwa favorito es Eleceed. Me encanta que el personaje más fuerte de ese mundo viva como un gato cuando no está luchando."
+  },
+  "experience": {
+    "title": "Experiencia profesional",
+    "jobs": [
       {
         "company": "Alcaldía de Medellín",
         "role": "Desarrollador React y Next.js",
-        "period": "Mar. 2025 – Actualidad"
+        "period": "Mar. 2025 – Actualidad",
+        "highlights": [
+          {
+            "value": "4 aplicaciones",
+            "label": "unificadas con un solo inicio de sesión (SSO)"
+          },
+          {
+            "value": "Decenas de millones",
+            "label": "de registros migrados a PostgreSQL sin pérdida de datos"
+          },
+          {
+            "value": "Cerca de 20",
+            "label": "funcionarios usan los dashboards y reportes"
+          }
+        ]
       },
       {
         "company": "Gobernación de Antioquia",
         "role": "Desarrollador Full-Stack (Django) – Práctica profesional",
-        "period": "Jul. 2024 – Dic. 2024"
+        "period": "Jul. 2024 – Dic. 2024",
+        "description": "Aplicación web creada desde cero con Python y Django para agilizar operaciones sobre bases de datos."
       }
-    ],
-    "aboutMe": "Sobre mí",
-    "funFactTitle": "Dato curioso",
-    "downloadCV": "Descargar CV"
+    ]
   },
   "skills": {
     "title": "Tecnologías"

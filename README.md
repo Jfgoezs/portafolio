@@ -28,7 +28,7 @@ My personal website, with my experience, tech stack and projects.
 
 ```
 src/
-  components/   Hero, Skills, Projects, Contact and the theme and language toggles
+  components/   Hero, Experience, Skills, Projects, Contact and the theme and language toggles
   context/      Theme context
   locales/      Spanish and English texts
   assets/       Images and resumes

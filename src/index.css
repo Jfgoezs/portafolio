@@ -37,6 +37,43 @@ html {
   color: var(--heading-color); /* Cambiado de #2d2d2d a variable */
 }
 
+/* Botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid var(--accent);
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn-outline {
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+.btn:hover {
+  background-color: var(--text-primary);
+  border-color: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* Variables CSS para modo claro/oscuro */
 :root {
   --bg-primary: #ffffff;
@@ -45,6 +82,8 @@ html {
   --text-secondary: #666;
   --heading-color: #000000; /* Nueva variable para títulos en light mode */
   --accent: #6366f1;
+  --on-accent: #ffffff;
+  --border: #d9d9de;
   --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
@@ -55,5 +94,7 @@ html {
   --text-secondary: #cccccc;
   --heading-color: #ffffff; /* Títulos blancos en dark mode */
   --accent: #818cf8;
+  --on-accent: #1a1a1a;
+  --border: #4a4a4a;
   --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
 }

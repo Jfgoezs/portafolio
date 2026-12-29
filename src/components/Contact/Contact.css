@@ -1,5 +1,5 @@
 .contact {
-  background-color: var(--bg-primary);
+  background-color: var(--bg-secondary);
   text-align: center;
 }
 
@@ -24,7 +24,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  background-color: var(--bg-secondary);
+  background-color: var(--bg-primary);
   color: var(--text-primary);
   padding: 15px 25px;
   border-radius: 30px;
@@ -41,7 +41,7 @@
 .footer {
   margin-top: 60px;
   padding-top: 30px;
-  border-top: 1px solid var(--bg-secondary);
+  border-top: 1px solid var(--border);
   color: var(--text-secondary);
 }
 

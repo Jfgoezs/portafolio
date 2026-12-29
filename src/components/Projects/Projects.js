@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import { FiExternalLink, FiGithub } from 'react-icons/fi';
 import './Projects.css';
 import app3 from '../../assets/img/app3.png';
 import app2 from '../../assets/img/app2.png';
@@ -89,16 +90,6 @@ const Projects = () => {
             >
               <div className="project-image">
                 <img src={project.image} alt={project.title} />
-                <div className="project-overlay">
-                  <div className="project-links">
-                    <a href={project.projectLink} target="_blank" rel="noopener noreferrer">
-                      {t('projects.viewProject')}
-                    </a>
-                    <a href={project.codeLink} target="_blank" rel="noopener noreferrer">
-                      {t('projects.viewCode')}
-                    </a>
-                  </div>
-                </div>
               </div>
 
               <div className="project-content">
@@ -109,6 +100,29 @@ const Projects = () => {
                   {project.stack.map((tech, index) => (
                     <span key={index} className="stack-tag">{tech}</span>
                   ))}
+                </div>
+
+                <div className="project-links">
+                  <a
+                    href={project.projectLink}
+                    className="btn btn-primary"
+                    aria-label={`${t('projects.viewProject')}: ${project.title}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <FiExternalLink aria-hidden="true" />
+                    {t('projects.viewProject')}
+                  </a>
+                  <a
+                    href={project.codeLink}
+                    className="btn btn-outline"
+                    aria-label={`${t('projects.viewCode')}: ${project.title}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <FiGithub aria-hidden="true" />
+                    {t('projects.viewCode')}
+                  </a>
                 </div>
               </div>
             </motion.div>

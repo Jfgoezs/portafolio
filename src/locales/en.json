@@ -5,24 +5,44 @@
   "hero": {
     "name": "Felipe Goez",
     "role": "Full-Stack Developer",
-    "bio": "Full-Stack Developer with 2+ years of experience in React, Next.js, Node.js and Django. I built a single sign-on (SSO) system for 4 applications and led the migration of tens of millions of cadastral and registry records to PostgreSQL. I also build dashboards and admin tools for operational teams. Open to remote roles.",
-    "funFact": "My favorite manhwa is Eleceed. I love that the strongest character in that world lives as a cat when he's not fighting.",
-    "background": "Professional Experience",
-    "experiences": [
+    "stack": "React · Next.js · Node.js",
+    "location": "Medellín, Colombia. Open to remote work",
+    "contactMe": "Contact me",
+    "downloadCV": "Download CV",
+    "aboutMe": "About Me",
+    "bio": "I build web applications, dashboards and admin tools. I have 2+ years of experience and work across the whole process, from gathering requirements and modeling data to delivering the interface.",
+    "funFactTitle": "Fun Fact",
+    "funFact": "My favorite manhwa is Eleceed. I love that the strongest character in that world lives as a cat when he's not fighting."
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "jobs": [
       {
         "company": "Medellín City Hall (Alcaldía de Medellín)",
         "role": "React and Next.js Developer",
-        "period": "Mar 2025 – Present"
+        "period": "Mar 2025 – Present",
+        "highlights": [
+          {
+            "value": "4 applications",
+            "label": "unified under a single sign-on (SSO) system"
+          },
+          {
+            "value": "Tens of millions",
+            "label": "of records migrated to PostgreSQL with zero data loss"
+          },
+          {
+            "value": "About 20",
+            "label": "operational staff use the dashboards and reports"
+          }
+        ]
       },
       {
         "company": "Government of Antioquia (Gobernación de Antioquia)",
         "role": "Full-Stack Developer (Django) – Internship",
-        "period": "Jul 2024 – Dec 2024"
+        "period": "Jul 2024 – Dec 2024",
+        "description": "Web application built from scratch with Python and Django to streamline database operations."
       }
-    ],
-    "aboutMe": "About Me",
-    "funFactTitle": "Fun Fact",
-    "downloadCV": "Download CV"
+    ]
   },
   "skills": {
     "title": "Technologies"

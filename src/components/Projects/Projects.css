@@ -1,5 +1,5 @@
 .projects {
-  background-color: var(--bg-secondary);
+  background-color: var(--bg-primary);
 }
 
 .projects-grid {
@@ -14,6 +14,8 @@
   border-radius: 16px;
   overflow: hidden;
   box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
   transition: transform 0.3s ease;
 }
 
@@ -34,45 +36,24 @@
   transform: scale(1.1);
 }
 
-.project-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: rgba(0, 0, 0, 0.8);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.project-card:hover .project-overlay {
-  opacity: 1;
-}
-
-.project-links {
-  display: flex;
-  gap: 15px;
-}
-
-.project-links a {
-  background-color: var(--accent);
-  color: white;
-  padding: 10px 20px;
-  border-radius: 20px;
-  text-decoration: none;
-  font-weight: 600;
-  transition: background-color 0.3s ease;
-}
-
-.project-links a:hover {
-  background-color: var(--text-primary);
-}
-
 .project-content {
   padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Botones siempre visibles y alineados al pie de la tarjeta */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.project-links .btn {
+  flex: 1 1 130px;
 }
 
 .project-content h3 {

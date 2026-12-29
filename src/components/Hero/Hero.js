@@ -1,48 +1,36 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import { FiDownload, FiMail, FiMapPin } from 'react-icons/fi';
 import './Hero.css';
 import miFoto from '../../assets/img/yo.jpg';
 import cvEs from '../../assets/CvFelipeGoez-Español.pdf';
 import cvEn from '../../assets/CvFelipeGoez.pdf';
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.2
+    }
+  }
+};
+
+const itemVariants = {
+  hidden: { y: 20, opacity: 0 },
+  visible: {
+    y: 0,
+    opacity: 1,
+    transition: { duration: 0.5 }
+  }
+};
 
 const Hero = () => {
   const { t, i18n } = useTranslation();
 
   // Seleccionar el CV según el idioma actual
   const isSpanish = i18n.resolvedLanguage === 'es';
-  const currentCV = isSpanish ? cvEs : cvEn;
-
-  const userData = {
-    name: t('hero.name'),
-    role: t('hero.role'),
-    bio: t('hero.bio'),
-    funFact: t('hero.funFact'),
-    background: t('hero.background'),
-    experiences: t('hero.experiences', { returnObjects: true }),
-    avatar: miFoto,
-    cvLink: currentCV,
-    cvFileName: isSpanish ? 'Felipe-Goez-CV-ES.pdf' : 'Felipe-Goez-CV-EN.pdf'
-  };
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2
-      }
-    }
-  };
-
-  const itemVariants = {
-    hidden: { y: 20, opacity: 0 },
-    visible: {
-      y: 0,
-      opacity: 1,
-      transition: { duration: 0.5 }
-    }
-  };
 
   return (
     <section id="hero" className="hero section">
@@ -53,63 +41,49 @@ const Hero = () => {
           initial="hidden"
           animate="visible"
         >
-          {/* Div1: Avatar */}
-          <motion.div className="bento-cell div1" variants={itemVariants}>
-            <img src={userData.avatar} alt={userData.name} className="avatar" />
-          </motion.div>
+          <motion.div className="bento-cell hero-intro" variants={itemVariants}>
+            <img src={miFoto} alt={t('hero.name')} className="avatar" />
 
-          {/* Div2: Nombre y rol */}
-          <motion.div className="bento-cell div2" variants={itemVariants}>
-            <h1>{userData.name}</h1>
-            <h2>{userData.role}</h2>
-          </motion.div>
+            <div className="hero-info">
+              <h1>{t('hero.name')}</h1>
+              <h2>{t('hero.role')}</h2>
+              <p className="hero-stack">{t('hero.stack')}</p>
 
-          {/* Div3: Experiencia Profesional */}
-          <motion.div className="bento-cell div3" variants={itemVariants}>
-            <h3>{userData.background}</h3>
-            <div className="experience-list">
-              {userData.experiences.map((exp, index) => (
-                <React.Fragment key={index}>
-                  <div className="experience-item">
-                    <h4>{exp.company}</h4>
-                    <p>{exp.role}</p>
-                    <small>{exp.period}</small>
-                  </div>
-                  {index < userData.experiences.length - 1 && <br />}
-                </React.Fragment>
-              ))}
+              <div className="hero-actions">
+                <a href="#contact" className="btn btn-primary">
+                  <FiMail aria-hidden="true" />
+                  {t('hero.contactMe')}
+                </a>
+                <a
+                  href={isSpanish ? cvEs : cvEn}
+                  className="btn btn-outline"
+                  download={isSpanish ? 'Felipe-Goez-CV-ES.pdf' : 'Felipe-Goez-CV-EN.pdf'}
+                >
+                  <FiDownload aria-hidden="true" />
+                  {t('hero.downloadCV')}
+                </a>
+              </div>
+
+              <p className="hero-location">
+                <FiMapPin aria-hidden="true" />
+                {t('hero.location')}
+              </p>
             </div>
           </motion.div>
 
-          {/* Div4: Fun Fact */}
-          <motion.div className="bento-cell div4" variants={itemVariants}>
-            <h3>{t('hero.funFactTitle')}</h3>
-            <p>{userData.funFact}</p>
-          </motion.div>
-
-          {/* Div5: Bio */}
-          <motion.div className="bento-cell div5" variants={itemVariants}>
+          <motion.div className="bento-cell" variants={itemVariants}>
             <h3>{t('hero.aboutMe')}</h3>
-            <p>{userData.bio}</p>
+            <p>{t('hero.bio')}</p>
           </motion.div>
 
-          {/* Div6: CV */}
-          <motion.div className="bento-cell div6" variants={itemVariants}>
-            <motion.a
-              href={userData.cvLink}
-              className="cta-button"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              download={userData.cvFileName}
-            >
-              {t('hero.downloadCV')}
-            </motion.a>
+          <motion.div className="bento-cell hero-fun-fact" variants={itemVariants}>
+            <h3>{t('hero.funFactTitle')}</h3>
+            <p>{t('hero.funFact')}</p>
           </motion.div>
-
         </motion.div>
       </div>
     </section>
   );
 };
 
-export default Hero;  
+export default Hero;
