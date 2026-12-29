@@ -44,6 +44,27 @@
       }
     ]
   },
+  "education": {
+    "title": "Formación e idiomas",
+    "studiesTitle": "Estudios",
+    "studies": [
+      {
+        "degree": "Ingeniero Informático",
+        "school": "Politécnico Colombiano Jaime Isaza Cadavid, 2025"
+      },
+      {
+        "degree": "Técnico en Diseño e Integración de Multimedia",
+        "school": "SENA, 2018"
+      }
+    ],
+    "english": {
+      "title": "Inglés",
+      "level": "C2 Proficiente",
+      "detail": "Lectura y escucha. Certificado EF SET 2026, puntaje 87/100.",
+      "link": "Ver certificado",
+      "url": "https://cert.efset.org/es/6zkpH4"
+    }
+  },
   "skills": {
     "title": "Tecnologías"
   },

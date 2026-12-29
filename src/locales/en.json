@@ -44,6 +44,27 @@
       }
     ]
   },
+  "education": {
+    "title": "Education & Languages",
+    "studiesTitle": "Education",
+    "studies": [
+      {
+        "degree": "Computer Engineering",
+        "school": "Politécnico Colombiano Jaime Isaza Cadavid, 2025"
+      },
+      {
+        "degree": "Technical Diploma in Multimedia Design and Integration",
+        "school": "SENA, 2018"
+      }
+    ],
+    "english": {
+      "title": "English",
+      "level": "C2 Proficient",
+      "detail": "Reading and listening. EF SET certificate 2026, score 87/100.",
+      "link": "View certificate",
+      "url": "https://cert.efset.org/en/6zkpH4"
+    }
+  },
   "skills": {
     "title": "Technologies"
   },

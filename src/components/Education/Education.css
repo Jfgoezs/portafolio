@@ -1,0 +1,61 @@
+/* Continúa el bloque de Experiencia: mismo fondo y sin doble espacio */
+.education {
+  background-color: var(--bg-primary);
+  padding-top: 0;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.education-card {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.education-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  color: var(--heading-color);
+}
+
+.education-card p,
+.education-studies span {
+  color: var(--text-secondary);
+}
+
+.education-studies {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+
+.education-studies strong {
+  display: block;
+  color: var(--heading-color);
+}
+
+.education-card .education-level {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.education-card .btn {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 22px;
+  }
+}
