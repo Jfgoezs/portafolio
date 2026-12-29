@@ -5,12 +5,22 @@ import { FiExternalLink, FiGithub } from 'react-icons/fi';
 import './Projects.css';
 import app3 from '../../assets/img/app3.png';
 import app2 from '../../assets/img/app2.png';
+import minuta from '../../assets/img/minuta.png';
 import parceras from '../../assets/img/parceras.png';
 
 const Projects = () => {
   const { t } = useTranslation();
   
   const projects = [
+    {
+      id: 4,
+      title: "Minuta",
+      description: t('projects.descriptions.minuta'),
+      stack: ["Next.js", "TypeScript", "Gemini", "PostgreSQL (Neon)", "Zod", "Vitest", "GitHub Actions"],
+      projectLink: "https://minuta.jfgoezs.online/",
+      codeLink: "https://github.com/Jfgoezs/minuta",
+      image: minuta
+    },
     {
       id: 1,
       title: "Parceras",
