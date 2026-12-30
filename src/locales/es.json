@@ -77,6 +77,7 @@
       "parceras": "Plataforma de acompañamiento psicosocial a mujeres. Centraliza fichas, seguimientos y oportunidades, y alerta qué casos atender primero. Demo con datos ficticios.",
       "syncro": "Organizador personal con tareas diarias, agenda y rutinas de gimnasio. Cada persona tiene su cuenta y sus datos protegidos, y la demo se abre con un clic. Con pruebas automáticas en cada cambio.",
       "capituloCero": "Mis manhwas recomendados en una página que se lee como un manga. La portada es una serpiente 3D de arena que reacciona a tus rayos, y cada título tiene un dibujo propio hecho con código.",
+      "cupo": "Reservas para barberos, manicuristas, dermatólogos y otros servicios. El cliente busca por nombre o rubro y aparta una hora libre; el afiliado maneja su agenda, precios y horario. Demo con datos ficticios.",
       "finanzas": "Dashboard que muestra en qué se va el dinero: registra ingresos y gastos, los filtra por categoría o mes y grafica su evolución."
     }
   },

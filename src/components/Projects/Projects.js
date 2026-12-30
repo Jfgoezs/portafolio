@@ -5,6 +5,7 @@ import { FiExternalLink, FiGithub } from 'react-icons/fi';
 import './Projects.css';
 import app3 from '../../assets/img/app3.png';
 import app2 from '../../assets/img/app2.png';
+import cupo from '../../assets/img/cupo.png';
 import minuta from '../../assets/img/minuta.png';
 import capituloCero from '../../assets/img/capitulo-cero.png';
 import parceras from '../../assets/img/parceras.png';
@@ -48,6 +49,15 @@ const Projects = () => {
       projectLink: "https://cero.jfgoezs.online/",
       codeLink: "https://github.com/Jfgoezs/capitulo-cero",
       image: capituloCero
+    },
+    {
+      id: 6,
+      title: "Cupo",
+      description: t('projects.descriptions.cupo'),
+      stack: ["Next.js", "TypeScript", "PostgreSQL (Neon)", "Zod", "Vitest"],
+      projectLink: "https://cupo.jfgoezs.online/",
+      codeLink: "https://github.com/Jfgoezs/cupo",
+      image: cupo
     },
     {
       id: 3,

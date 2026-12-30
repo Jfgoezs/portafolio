@@ -77,6 +77,7 @@
       "parceras": "Case management platform for a women's psychosocial support program. It centralizes profiles, follow-ups and opportunities, and flags who needs attention first. Demo uses fictional data.",
       "syncro": "Personal organizer with daily tasks, a calendar and gym routines. Every person has an account with protected data, and the demo opens in one click. Automated tests run on every change.",
       "capituloCero": "My recommended manhwa on a page that reads like a manga. The cover is a 3D sand serpent that reacts to your lightning, and every title has original artwork made with code.",
+      "cupo": "Booking for barbers, nail artists, dermatologists and other services. Clients search by name or trade and pick a free time; providers manage their schedule, prices and hours. Demo uses fictional data (in Spanish).",
       "finanzas": "Dashboard that shows where the money goes: record income and expenses, filter them by category or month, and chart how they change over time."
     }
   },
