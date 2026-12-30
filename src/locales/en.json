@@ -76,6 +76,7 @@
       "minuta": "Turns a meeting transcript into software requirements with AI. Code checks that every quote is real, anything nobody said is marked as an assumption, and contradictions are flagged. Examples open without an account (in Spanish).",
       "parceras": "Case management platform for a women's psychosocial support program. It centralizes profiles, follow-ups and opportunities, and flags who needs attention first. Demo uses fictional data.",
       "syncro": "Personal organizer with daily tasks, a calendar and gym routines. Every person has an account with protected data, and the demo opens in one click. Automated tests run on every change.",
+      "capituloCero": "My recommended manhwa on a page that reads like a manga. The cover is a 3D sand serpent that reacts to your lightning, and every title has original artwork made with code.",
       "finanzas": "Dashboard that shows where the money goes: record income and expenses, filter them by category or month, and chart how they change over time."
     }
   },

@@ -6,6 +6,7 @@ import './Projects.css';
 import app3 from '../../assets/img/app3.png';
 import app2 from '../../assets/img/app2.png';
 import minuta from '../../assets/img/minuta.png';
+import capituloCero from '../../assets/img/capitulo-cero.png';
 import parceras from '../../assets/img/parceras.png';
 
 const Projects = () => {
@@ -38,6 +39,15 @@ const Projects = () => {
       projectLink: "https://syncro.jfgoezs.online/",
       codeLink: "https://github.com/Jfgoezs/syncro",
       image: app2
+    },
+    {
+      id: 5,
+      title: "Capítulo Cero",
+      description: t('projects.descriptions.capituloCero'),
+      stack: ["React", "TypeScript", "Three.js", "GLSL", "SVG", "Vite"],
+      projectLink: "https://capitulo-cero.vercel.app/",
+      codeLink: "https://github.com/Jfgoezs/capitulo-cero",
+      image: capituloCero
     },
     {
       id: 3,

@@ -76,6 +76,7 @@
       "minuta": "Convierte la transcripción de una reunión en requerimientos con IA. Comprueba con código que cada cita exista, marca lo que nadie dijo como suposición y señala contradicciones. Los ejemplos se abren sin cuenta.",
       "parceras": "Plataforma de acompañamiento psicosocial a mujeres. Centraliza fichas, seguimientos y oportunidades, y alerta qué casos atender primero. Demo con datos ficticios.",
       "syncro": "Organizador personal con tareas diarias, agenda y rutinas de gimnasio. Cada persona tiene su cuenta y sus datos protegidos, y la demo se abre con un clic. Con pruebas automáticas en cada cambio.",
+      "capituloCero": "Mis manhwas recomendados en una página que se lee como un manga. La portada es una serpiente 3D de arena que reacciona a tus rayos, y cada título tiene un dibujo propio hecho con código.",
       "finanzas": "Dashboard que muestra en qué se va el dinero: registra ingresos y gastos, los filtra por categoría o mes y grafica su evolución."
     }
   },
