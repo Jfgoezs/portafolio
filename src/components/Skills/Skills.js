@@ -4,21 +4,16 @@ import { useTranslation } from 'react-i18next';
 import {
   SiReact,
   SiNextdotjs,
+  SiTypescript,
   SiJavascript,
-  SiHtml5,
-  SiCss,
   SiTailwindcss,
-  SiAntdesign,
-  SiFramer,
-  SiChartdotjs,
   SiNodedotjs,
   SiPython,
   SiDjango,
   SiPostgresql,
-  SiMysql,
   SiPrisma,
   SiGit,
-  SiGithub,
+  SiGooglegemini,
   SiClaude
 } from 'react-icons/si';
 import { FaChartBar } from 'react-icons/fa';
@@ -31,22 +26,17 @@ const Skills = () => {
   const skills = [
     { name: "React", icon: SiReact, color: "#61DAFB" },
     { name: "Next.js", icon: SiNextdotjs, color: "var(--text-primary)" },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
     { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
-    { name: "HTML5", icon: SiHtml5, color: "#E34F26" },
-    { name: "CSS3", icon: SiCss, color: "#1572B6" },
     { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
-    { name: "Ant Design", icon: SiAntdesign, color: "#1677FF" },
-    { name: "Framer Motion", icon: SiFramer, color: "#0055FF" },
-    { name: "Chart.js", icon: SiChartdotjs, color: "#FF6384" },
     { name: "Node.js", icon: SiNodedotjs, color: "#339933" },
     { name: "Python", icon: SiPython, color: "#3776AB" },
     { name: "Django", icon: SiDjango, color: "#44B78B" },
     { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
-    { name: "MySQL", icon: SiMysql, color: "#4479A1" },
     { name: "Prisma", icon: SiPrisma, color: "var(--text-primary)" },
     { name: "Git", icon: SiGit, color: "#F05032" },
-    { name: "GitHub", icon: SiGithub, color: "var(--text-primary)" },
     { name: "Power BI", icon: FaChartBar, color: "#F2C811" },
+    { name: "Gemini API", icon: SiGooglegemini, color: "#8E75B2" },
     { name: "Claude Code", icon: SiClaude, color: "#D97757" }
   ];
 

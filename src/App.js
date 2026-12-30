@@ -20,8 +20,8 @@ function App() {
         <Hero />
         <Experience />
         <Education />
-        <Skills />
         <Projects />
+        <Skills />
         <Contact />
       </div>
     </ThemeProvider>

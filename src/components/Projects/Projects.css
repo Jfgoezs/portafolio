@@ -1,5 +1,5 @@
 .projects {
-  background-color: var(--bg-primary);
+  background-color: var(--bg-secondary);
 }
 
 .projects-grid {
@@ -10,7 +10,7 @@
 }
 
 .project-card {
-  background-color: var(--bg-secondary);
+  background-color: var(--bg-primary);
   border-radius: 16px;
   overflow: hidden;
   box-shadow: var(--shadow);
