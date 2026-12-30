@@ -45,7 +45,7 @@ const Projects = () => {
       title: "Capítulo Cero",
       description: t('projects.descriptions.capituloCero'),
       stack: ["React", "TypeScript", "Three.js", "GLSL", "SVG", "Vite"],
-      projectLink: "https://capitulo-cero.vercel.app/",
+      projectLink: "https://cero.jfgoezs.online/",
       codeLink: "https://github.com/Jfgoezs/capitulo-cero",
       image: capituloCero
     },
