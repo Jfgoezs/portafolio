@@ -14,7 +14,7 @@
   width: 142px;
   background-color: var(--bg-secondary);
   border-radius: 16px;
-  padding: 20px;
+  padding: 20px 8px;
   text-align: center;
   box-shadow: var(--shadow);
   transition: transform 0.3s ease;

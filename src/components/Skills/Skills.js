@@ -12,7 +12,7 @@ import {
   SiDjango,
   SiPostgresql,
   SiPrisma,
-  SiGit,
+  SiGithubactions,
   SiGooglegemini,
   SiClaude
 } from 'react-icons/si';
@@ -34,7 +34,7 @@ const Skills = () => {
     { name: "Django", icon: SiDjango, color: "#44B78B" },
     { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
     { name: "Prisma", icon: SiPrisma, color: "var(--text-primary)" },
-    { name: "Git", icon: SiGit, color: "#F05032" },
+    { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
     { name: "Power BI", icon: FaChartBar, color: "#F2C811" },
     { name: "Gemini API", icon: SiGooglegemini, color: "#8E75B2" },
     { name: "Claude Code", icon: SiClaude, color: "#D97757" }
