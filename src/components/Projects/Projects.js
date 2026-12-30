@@ -43,7 +43,7 @@ const Projects = () => {
       id: 3,
       title: "Finanzas Mini",
       description: t('projects.descriptions.finanzas'),
-      stack: ["Next.js 14", "PostgreSQL (Neon)", "Tailwind CSS", "Prisma", "Chart.js", "Framer Motion", "Ant Design"],
+      stack: ["Next.js 14", "PostgreSQL (Neon)", "Tailwind CSS", "Prisma", "Recharts", "Ant Design"],
       projectLink: "https://finanzas-mini.jfgoezs.online/", 
       codeLink: "https://github.com/Jfgoezs/finanzas",
       image: app3
